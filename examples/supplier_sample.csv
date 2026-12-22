@@ -1,0 +1,8 @@
+sku;parent_sku;title;short_description;description;price;stock;weight;ean;manufacturer;categories;image_urls;variant_attribute;variant_value;active
+ART-1001;;Bluetooth Kopfhörer Pro;Kabelloser Over-Ear Kopfhörer;Premium Bluetooth-Kopfhörer mit aktiver Geräuschunterdrückung und 30h Laufzeit.;129,90 €;25;0,28;4006381333931;AudioTech;Elektronik > Audio > Kopfhörer;https://example.invalid/art1001_main.jpg|ftp://bad-protocol.example/ignored.jpg;;;ja
+ART-1001-BLK;ART-1001;;;;129,90 €;15;0,28;4006381333948;AudioTech;;;Farbe;Schwarz;1
+ART-1001-SLV;ART-1001;;;;139,90 €;10;0,28;4006381333955;AudioTech;;;Farbe;Silber;1
+ART-1002;;Espressomaschine Barista;Siebträger aus Edelstahl;Kompakte Espressomaschine für perfekten Espresso mit Milchschaumdüse.;1.249,00 €;8;7,50;4006381333962;CafeMeister;Haushalt > Küche > Kaffee;https://example.invalid/espresso_1.png|https://example.invalid/espresso_2.png;;;1
+ART-1002;;Duplikat Espressomaschine;Sollte abgelehnt werden;Doppelte SKU zum Testen der Idempotenz.;999,00 €;1;7,50;4006381333962;CafeMeister;Haushalt > Küche > Kaffee;;;;1
+ART-1003;;;"Ohne Titel";Dieser Eintrag hat keinen Titel und muss abgelehnt werden.;19,99;5;0,5;4006381333979;TestBrand;Sonstiges;;;;1
+ORPHAN-1;MISSING-PARENT;;;;29,90;3;0,2;4006381333986;TestBrand;;;Größe;M;1

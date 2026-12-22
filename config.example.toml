@@ -1,0 +1,54 @@
+# Gambio CSV-Import für Lieferanten — configuration example.
+# Copy to config.toml and adjust column names to match your supplier CSV.
+
+[source]
+delimiter = ";"
+encoding = "utf-8-sig"
+category_separator = ">"
+image_url_separator = "|"
+
+[columns]
+sku = "sku"
+parent_sku = "parent_sku"
+title = "title"
+short_description = "short_description"
+description = "description"
+price = "price"
+stock = "stock"
+weight = "weight"
+ean = "ean"
+manufacturer = "manufacturer"
+categories = "categories"
+image_urls = "image_urls"
+variant_attribute = "variant_attribute"
+variant_value = "variant_value"
+active = "active"
+
+[gambio]
+delimiter = ";"
+encoding = "utf-8"
+language_code = "de"
+max_category_depth = 4
+max_additional_images = 5
+default_tax_class_id = 1
+default_status = 1
+products_filename = "gambio_products.csv"
+variants_filename = "gambio_variants.csv"
+
+[images]
+output_dir = "images"
+timeout_seconds = 10.0
+max_retries = 2
+retry_backoff_seconds = 0.5
+max_workers = 4
+max_size_bytes = 10485760
+overwrite = false
+allowed_content_types = [
+    "image/jpeg",
+    "image/png",
+    "image/webp",
+    "image/gif",
+]
+
+[logging]
+level = "INFO"
